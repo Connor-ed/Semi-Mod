@@ -13,10 +13,6 @@ Currently Semi-Mod is just a Max Project but the goal is integrate this into "Th
 
 - Synth Engine (Available)
 
-- M4L Device (In Progress)
+- M4L Device (Available)
 
 - VST3 & AU plugins (Planned)
-
-- Web Assembly build (Planned)
-
-- TPP integration (Planned) - Requires Web Assembly build
