@@ -3,7 +3,9 @@ A Behringer Crave inspired Synth Engine built in Max
 
 
 # About
-Semi-Mod is being built to better represent Crave patches in "The Patch Project". This will allow for a smaller application size and less reliance on user uploaded recordings. 
+Semi-Mod is a semi-modular monophonic synthesizer for Ableton Live. Inspired by classic 32-step desktop monosynths, it features a fully functioning virtual patch bay that allows for endless routing and sound-design creativity
+
+Support Semi-Mod: https://connordevices.gumroad.com/l/Semi-Mod
 
 # Road Map
 
